@@ -1,61 +1,124 @@
-
 # Lesson 01 — Introduction to Robotics
 
-## Lesson Overview
+## 1. Lesson Overview
 
-In this lesson, students will become familiar with the fundamentals of robotics, understand what robots are, explore their main components, and learn how robotics is used in everyday life.
+Welcome to the first lesson of the Robotics course.
 
-## Learning Objectives
+In this lesson, students will explore the fundamentals of robotics and discover how robots interact with the world around them. They will learn what robots are, how they work, what components they consist of, and where robotics is used in everyday life.
+
+Students will also be introduced to LEGO MINDSTORMS Robot Inventor and the Tricky robot, which will be used for practical activities throughout the course.
+
+## 2. Learning Objectives
 
 By the end of this lesson, students will be able to:
 
-- Explain what robotics is.
-- Identify robots in everyday life.
-- Understand the main components of a robot.
-- Describe the role of motors, sensors, and controllers.
-- Understand how a robot receives information and performs actions.
+- Define robotics and explain its purpose.
+- Understand what makes a machine a robot.
+- Identify different types of robots and their applications.
+- Recognize the main components of a robotic system.
+- Explain the basic functions of motors, sensors, and controllers.
+- Describe how robots receive information and perform actions.
+- Identify possible applications of robotics in everyday life.
 
-## Lesson Topics
+## 3. Lesson Topics
 
-1. What is robotics?
-2. What is a robot?
-3. Types of robots and their applications.
-4. Main components of a robot.
-5. Sensors, motors, and controllers.
-6. How robots interact with their environment.
+### Introduction to Robotics
 
-## Practical Work
+- What is robotics?
+- What is a robot?
+- How robots are used in modern life.
+- Examples of robots in different industries.
 
-**Task 1 — Identify Robots**
+### Robot Components
 
-Find three examples of robots used in everyday life. Describe what each robot does.
+- Controller — processes information and controls the robot.
+- Motors — provide movement and mechanical actions.
+- Sensors — collect information about the environment.
+- Structure — provides physical support for the robot.
 
-**Task 2 — Robot Components**
+### How Robots Work
 
-Identify the main components of a robot and explain the purpose of each one.
+A basic robotic system follows three main stages:
 
-**Task 3 — Design Your Own Robot**
+1. **Input** — sensors collect information from the environment.
+2. **Processing** — the controller processes the received information.
+3. **Output** — motors or other components perform an action.
 
-Think of a problem that could be solved with a robot. Describe your robot, its purpose, and the components it would need.
+## 4. Practical Work
 
-## Homework
+### Task 1 — Robotics in Everyday Life
 
-Design a concept for your own robot.
+Find three examples of robots used in everyday life.
 
-Your description should include:
+For each example, describe:
 
-- Robot name.
-- Purpose and functionality.
-- Environment where it will operate.
-- Sensors it may need.
-- Motors or other components it may use.
+- Where the robot is used.
+- What task it performs.
+- How it helps people.
+- What components it might use.
 
-You can present your idea as a drawing, diagram, or short written description.
+### Task 2 — Identify Robot Components
 
-## Lesson Materials
+Choose a robot and identify its main components.
 
-Materials will be added as they become available.
+Explain the purpose of:
 
-- Presentation: Coming soon.
-- Practical files: Coming soon.
-- Additional resources: Coming soon.
+- Controller.
+- Motors.
+- Sensors.
+- Physical structure.
+
+Describe how these components work together.
+
+### Task 3 — Design Your Own Robot
+
+Imagine that you are an engineer designing a robot to solve a real-world problem.
+
+Describe your idea:
+
+- What problem will your robot solve?
+- What will the robot do?
+- Where will it operate?
+- What sensors will it need?
+- What motors or other components will it use?
+
+Present your idea to the class.
+
+## 5. Homework
+
+### Project — My First Robot Concept
+
+Design your own robot and prepare a short presentation or written description.
+
+Your work must include:
+
+1. **Robot Name** — give your robot a name.
+2. **Purpose** — explain what problem it solves.
+3. **Environment** — describe where it will operate.
+4. **Components** — identify the controller, motors, and sensors it may need.
+5. **Functionality** — explain how the robot will work.
+6. **Design** — draw your robot or create a simple digital design.
+
+### Submission Requirements
+
+- Submit a drawing, diagram, or digital design.
+- Include a short explanation of the robot's functionality.
+- Be prepared to present your idea and answer questions.
+
+## 6. Lesson Materials
+
+The presentation for this lesson is available below.
+
+- **Presentation:** [Foundation Lesson 1 — LEGO Tricky (PPTX)](./Foundation_Lesson_1_LEGO_Tricky.pptx)
+
+Additional practical materials and resources will be published in this section when available.
+
+## 7. Key Takeaways
+
+In this lesson, students discover that a robot is more than just a machine. It combines mechanical components, electronic systems, and programming to perform specific tasks.
+
+Understanding these fundamentals will help students prepare for building and programming their own robots in the following lessons.
+
+---
+
+**Next Lesson:** Lesson 02 — Motor Movement

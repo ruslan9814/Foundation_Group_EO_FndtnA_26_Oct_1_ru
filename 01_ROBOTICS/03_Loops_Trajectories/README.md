@@ -1,62 +1,62 @@
-
 # Lesson 03 — Loops and Trajectories
 
 ## 1. Lesson Overview
 
-In this lesson, students will learn how to use loops to control repetitive robot actions and create movement patterns.
+In this lesson, students will explore how loops can be used to control repetitive robot actions and create different movement trajectories.
 
-Using LEGO MINDSTORMS Robot Inventor and the Tricky robot, students will explore how repeated instructions can simplify programs and help robots follow specific trajectories.
+Using LEGO MINDSTORMS Robot Inventor and the Tricky robot, students will learn how to repeat movement commands, organize instructions into loops, and create geometric paths.
 
-Through practical activities, students will learn how to combine movement commands, use loops, and create simple geometric paths.
+The lesson combines programming concepts with practical robotics activities. Students will experiment with repeated movements, program different trajectories, and observe how loops make robot programs more efficient.
 
 ## 2. Learning Objectives
 
 By the end of this lesson, students will be able to:
 
-- Understand the concept of repetition in programming.
-- Explain why loops are useful in robotics.
-- Identify situations where repeated actions are required.
-- Use loop blocks in robot programming.
-- Control the number of repetitions.
-- Create movement sequences using loops.
-- Program a robot to follow simple trajectories.
-- Test and improve the accuracy of robot movement.
+- Explain what loops are and why they are used in programming.
+- Understand the difference between repeating instructions manually and using loops.
+- Use repeat blocks in robot programming.
+- Set the number of loop repetitions.
+- Combine multiple movement commands inside a loop.
+- Create square and rectangular robot trajectories.
+- Understand how movement duration and turning angles affect a robot's path.
+- Test, analyze, and improve robot movement accuracy.
 
 ## 3. Lesson Topics
 
 ### Introduction to Loops
 
 - What is a loop?
-- Why do programmers use loops?
+- Why are loops important in programming?
 - Repeating instructions manually versus using loops.
-- Examples of loops in everyday life.
+- Examples of repetition in everyday life.
+- How loops simplify programs.
 
-### Loop Programming
+### Working with Loops in Robotics
 
-- Repeating movement commands.
 - Using repeat blocks.
 - Setting the number of repetitions.
-- Combining multiple commands inside a loop.
-- Understanding how repeated instructions affect robot behavior.
+- Placing movement commands inside a loop.
+- Combining multiple instructions into one repeated sequence.
+- Understanding how repeated commands affect robot behavior.
 
 ### Robot Trajectories
 
 - What is a trajectory?
 - Straight-line movement.
 - Square-shaped trajectories.
-- Rectangular movement patterns.
-- Combining forward movement and turns.
-- Understanding movement accuracy.
+- Rectangular trajectories.
+- Turning angles and movement direction.
+- Factors that affect movement accuracy.
 
 ## 4. Practical Work
 
 ### Task 1 — Repeated Movement
 
-Program the Tricky robot to move forward and stop.
+Create a program that makes the Tricky robot move forward and stop.
 
-Use a loop to repeat this movement sequence several times.
+Place the movement commands inside a loop and repeat the sequence several times.
 
-**Objective:** Understand how loops repeat a group of programming instructions.
+**Objective:** Understand how loops repeat a sequence of programming instructions.
 
 ### Task 2 — Square Trajectory
 
@@ -66,38 +66,39 @@ Requirements:
 
 1. Move forward.
 2. Turn approximately 90 degrees.
-3. Repeat the sequence four times.
+3. Repeat the movement sequence four times.
 4. Stop after completing the trajectory.
 
-**Objective:** Use loops to create a geometric movement pattern.
+**Objective:** Apply loops to create a geometric movement pattern.
 
 ### Task 3 — Rectangle Trajectory
 
-Program the robot to follow a rectangular path.
+Program the Tricky robot to follow a rectangular path.
 
 Requirements:
 
-- Move along the longer sides.
+- Move forward along the longer side.
 - Turn approximately 90 degrees.
-- Move along the shorter sides.
-- Complete the rectangle and stop.
+- Move forward along the shorter side.
+- Continue the sequence until the rectangle is complete.
+- Stop the robot.
 
-**Objective:** Understand how different movement distances create different trajectories.
+**Objective:** Understand how different movement distances and turning angles affect robot trajectories.
 
 ### Task 4 — Create Your Own Trajectory
 
-Design a movement pattern for the Tricky robot.
+Design your own movement pattern for the Tricky robot.
 
 Your program must:
 
-- Use at least one loop.
-- Include multiple movement commands.
-- Contain at least two different turning actions.
+- Include at least one loop.
+- Use multiple movement commands.
+- Include at least two turning actions.
 - Create a recognizable trajectory.
 
-Test your program and adjust the movement parameters if necessary.
+Test your program and adjust the movement parameters to improve accuracy.
 
-**Objective:** Apply loops creatively to solve a robotics movement challenge.
+**Objective:** Apply loops creatively to solve a robotics programming challenge.
 
 ## 5. Homework
 
@@ -111,49 +112,49 @@ Requirements:
 2. Include forward movement.
 3. Include turning movements.
 4. Repeat a sequence of commands.
-5. Finish at a designated stopping position.
+5. Make the robot complete the selected trajectory.
+6. Stop the robot at the end of the program.
 
 ### Additional Challenge — Geometric Patterns
 
-Try to program the robot to follow one of these patterns:
+Choose one of the following patterns and program the robot to follow it:
 
 - Triangle.
 - Square.
 - Rectangle.
 - Zigzag path.
 
-Choose one pattern and experiment with the movement parameters.
+Experiment with movement duration and turning angles to improve the accuracy of your trajectory.
 
-Think about the following questions:
+Answer the following questions:
 
-- Why are loops useful when creating trajectories?
+- Why are loops useful when creating robot trajectories?
 - What happens if the robot turns by an incorrect angle?
 - Why might the robot fail to return to its exact starting position?
-- How can you improve movement accuracy?
+- How can you improve the accuracy of robot movement?
 
 ## 6. Submission Requirements
 
 Students must submit:
 
 - A screenshot of their completed program.
-- A short video demonstrating the trajectory.
+- A short video demonstrating the robot's trajectory.
 - A brief explanation of how the loop works.
-- Answers to the additional challenge questions, if completed.
+- Answers to the homework questions.
 
 ## 7. Lesson Materials
 
-- **Presentation:** Coming soon.
-- **Practical Files:** Coming soon.
-- **Source Code:** Coming soon.
-- **Additional Resources:** Coming soon.
+The presentation for this lesson is available below.
 
-Additional materials will be published here when available.
+- **Presentation:** [Lesson 03 — Loops and Trajectories (PPTX)](./Урок%203_%20Циклы%20и%20траектории.pptx)
+
+Additional practical files, programming examples, and learning resources will be published in this section when available.
 
 ## 8. Key Takeaways
 
 Loops allow programmers to repeat instructions without writing the same commands multiple times.
 
-In robotics, loops are especially useful for creating repetitive movements, geometric trajectories, and more efficient programs.
+In robotics, loops are useful for creating repetitive movements, geometric trajectories, and more efficient programs.
 
 By combining loops with motor control, students can create more complex robot behaviors using fewer programming instructions.
 

@@ -1,51 +1,50 @@
-
 # Lesson 04 — Light and Sound Indication
 
 ## 1. Lesson Overview
 
-In this lesson, students will explore how robots use light and sound to communicate information and interact with their environment.
+In this lesson, students will explore how robots use light and sound signals to communicate information, indicate their current status, and interact with their environment.
 
-Using LEGO MINDSTORMS Robot Inventor and the Tricky robot, students will learn how to work with light and sound indicators, control visual and audio signals, and combine them with robot movements.
+Using LEGO MINDSTORMS Robot Inventor and the Tricky robot, students will learn how to control visual and audio indicators through programming blocks.
 
-Through practical activities, students will create programs that use light and sound to represent different robot states, provide feedback, and perform simple sequences of actions.
+Through practical activities, students will create light and sound sequences, combine different signals, and develop simple programs that allow a robot to communicate its actions and status.
 
 ## 2. Learning Objectives
 
 By the end of this lesson, students will be able to:
 
-- Understand the purpose of light and sound indicators in robotics.
-- Explain how robots use visual and audio signals.
-- Identify situations where light and sound can provide feedback.
+- Explain the purpose of light and sound indicators in robotics.
+- Understand how robots use visual and audio signals.
+- Identify situations where light and sound provide feedback.
 - Control light indicators using programming blocks.
-- Work with sound and audio commands.
+- Use sound commands in robot programs.
 - Create sequences using light and sound effects.
-- Combine indicators with robot movements.
-- Design simple programs that communicate different robot states.
+- Combine indicators with robot actions.
+- Design simple signaling systems for different robot states.
 
 ## 3. Lesson Topics
 
 ### Light Indication
 
 - What is light indication?
-- Why do robots use lights?
+- Why do robots use light signals?
 - Visual feedback in robotic systems.
 - Controlling light indicators.
-- Changing light colors and patterns, where supported.
-- Using light signals to represent different robot states.
+- Using different light colors and patterns, where supported.
+- Representing robot states through visual signals.
 
 ### Sound Indication
 
 - What is sound indication?
 - Why do robots use sound signals?
 - Sound effects and audio feedback.
-- Controlling sound using programming blocks.
-- Using sounds to communicate events and actions.
+- Controlling sound through programming blocks.
+- Using sounds to indicate events and actions.
 
 ### Combining Light and Sound
 
 - Using light and sound together.
 - Creating visual and audio signals.
-- Synchronizing indicators with robot movements.
+- Synchronizing indicators with robot actions.
 - Designing simple feedback systems.
 - Creating sequences of robotic actions.
 
@@ -53,28 +52,29 @@ By the end of this lesson, students will be able to:
 
 ### Task 1 — Light Indicator
 
-Create a program that uses the robot's available light indicator.
+Create a program that controls the light indicator of the Tricky robot.
 
 Requirements:
 
 1. Start the program.
 2. Activate the light indicator.
-3. Change the light signal or pattern, where supported.
-4. Turn the indicator off.
+3. Change the light signal or pattern, using the available programming options.
+4. Turn off the indicator.
 
 **Objective:** Understand how visual signals can be controlled through programming.
 
 ### Task 2 — Sound Signals
 
-Create a program that makes the robot produce sound signals.
+Create a program that makes the Tricky robot produce different sound signals.
 
 Requirements:
 
 - Play a sound when the program starts.
 - Play another sound after a specific action.
-- Stop or finish the sound sequence.
+- Create a sequence of sound signals.
+- Finish the program.
 
-**Objective:** Learn how sound can be used to provide feedback.
+**Objective:** Learn how sound can be used to provide feedback and communicate events.
 
 ### Task 3 — Light and Sound Sequence
 
@@ -86,21 +86,21 @@ Example sequence:
 2. Play a sound.
 3. Change the light signal.
 4. Play another sound.
-5. Turn off the indicator.
+5. Turn off the light indicator.
 
 **Objective:** Combine visual and audio feedback in one program.
 
 ### Task 4 — Robot Status Indicator
 
-Design a simple system that uses light and sound to communicate the robot's status.
+Design a simple signaling system that uses light and sound to communicate the robot's status.
 
-For example:
+Your program should represent three different states:
 
-- Starting — a light signal and a sound.
-- Working — a different light signal.
-- Completed — a final sound and light signal.
+- **Starting** — activate a light signal and play a sound.
+- **Working** — use a different light signal to indicate that the robot is active.
+- **Completed** — play a final sound and activate a completion signal.
 
-Test your program and make improvements.
+Test your program and make improvements where necessary.
 
 **Objective:** Apply light and sound indication to a practical robotics scenario.
 
@@ -122,12 +122,12 @@ Your program should include:
 
 Imagine that your robot needs to communicate with people without using words.
 
-Design a simple signaling system.
+Design your own signaling system.
 
 Explain:
 
-- What does each light signal mean?
-- What does each sound mean?
+- What does each light signal represent?
+- What does each sound signal mean?
 - How can a person understand the robot's current state?
 - Why are visual and audio signals useful in robotics?
 
@@ -152,9 +152,11 @@ Additional practical files, programming examples, and learning resources will be
 
 Light and sound indicators allow robots to communicate information about their current state, actions, and events.
 
-By combining visual and audio signals with programming logic, students can create more interactive and understandable robotic systems.
+Visual signals help people recognize information quickly, while audio signals can attract attention and indicate important events.
 
-These techniques are useful in many real-world applications, including warning systems, smart devices, autonomous robots, and industrial automation.
+By combining light, sound, and programming logic, students can create more interactive and understandable robotic systems.
+
+These concepts are used in many real-world applications, including warning systems, smart devices, autonomous robots, and industrial automation.
 
 ---
 

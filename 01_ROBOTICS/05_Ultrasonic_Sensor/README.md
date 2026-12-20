@@ -109,9 +109,7 @@ Students must submit:
 
 ## Lesson Materials
 
-- **Presentation:** To be added.
-- **Practical Tasks:** Included in the lesson.
-- **Homework:** Smart Obstacle Detection System.
+- **Presentation:** [Урок 5. Ультразвуковой датчик: обнаружение препятствий и измерение расстояния.pptx](./Урок%205.%20Ультразвуковой%20датчик%20обнаружение%20препятствий%20и%20измерение%20расстояния.pptx)
 
 ## Key Takeaways
 

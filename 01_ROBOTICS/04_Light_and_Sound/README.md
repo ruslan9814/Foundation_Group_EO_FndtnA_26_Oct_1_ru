@@ -144,7 +144,7 @@ Students must submit:
 
 The presentation for this lesson is available below.
 
-- **Presentation:** [Урок 4. Световая и звуковая индикация робота.pptx](./Урок_4_Световая_и_звуковая_индикация.pptx)
+- **Presentation:** [Урок 4. Световая и звуковая индикация робота.pptx](./Урок%204.%20Световая%20и%20звуковая%20индикация%20робота.pptx)
 
 Additional practical files, programming examples, and learning resources will be published in this section when available.
 

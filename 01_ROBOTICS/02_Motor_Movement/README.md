@@ -123,10 +123,7 @@ Observe whether the robot returns close to its starting position. If it does not
 
 ## 6. Lesson Materials
 
-- **Presentation:** Coming soon.
-- **Practical Files:** Coming soon.
-- **Source Code:** Coming soon.
-- **Additional Resources:** Coming soon.
+- Presentation: Foundation Lesson 2 — Motor Movement (PPTX)
 
 ## 7. Key Takeaways
 

@@ -1,4 +1,3 @@
-
 # Lesson 06 — Color Sensor
 
 ## Overview
@@ -55,7 +54,7 @@ By the end of this lesson, students will be able to:
 
 Program the robot to recognize different colors.
 
-Expected result:
+**Expected result:**
 - The robot detects a color.
 - It identifies the detected color.
 - It performs a corresponding action.
@@ -64,7 +63,7 @@ Expected result:
 
 Create a program in which the robot reacts differently to different colors.
 
-Example:
+**Example:**
 - Red — stop.
 - Green — move forward.
 - Blue — play a sound or perform another action.
@@ -113,9 +112,9 @@ Students should submit:
 
 ## Lesson Materials
 
-- Presentation: To be added.
-- Practical exercises: Color recognition, object sorting, and line following.
-- Homework: Smart Color Sorting Robot.
+- **Presentation:** [Урок 6. Датчик цвета: распознавание, сортировка и движение по линии.pptx](./Урок%206.%20Датчик%20цвета%20распознавание%2C%20сортировка%20и%20движение%20по%20линии.pptx)
+- **Practical exercises:** Color recognition, object sorting, and line following.
+- **Homework:** Smart Color Sorting Robot.
 
 ## Key Takeaways
 

@@ -146,7 +146,7 @@ Students must submit:
 
 The presentation for this lesson is available below.
 
-- **Presentation:** [Урок 3. Циклы и траектории движения робота.pptx.](./Урок%203_%20Циклы%20и%20траектории.pptx)
+- **Presentation:** [Урок 3. Циклы и траектории движения робота.pptx.](Урок 3. Циклы и траектории движения робота.pptx)
 
 Additional practical files, programming examples, and learning resources will be published in this section when available.
 
